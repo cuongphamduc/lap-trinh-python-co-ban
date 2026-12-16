@@ -1,0 +1,15 @@
+truong = "Học viện Công nghệ Bưu chính Viễn thông"
+
+len(truong)
+
+truong.upper()
+
+"đường" in "con đường học tập"
+
+ord("A")
+
+ord("ễ")
+
+chr(7877)
+
+"Tôi ♥ Python 🐍"

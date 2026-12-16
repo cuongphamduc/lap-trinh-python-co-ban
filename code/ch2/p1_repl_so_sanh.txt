@@ -1,0 +1,23 @@
+diem = 8.5
+
+diem == 8.5
+
+diem != 8.5
+
+diem > 9
+
+diem >= 8.5
+
+diem < 4.0
+
+"python" == "Python"
+
+"python" == "Python".lower()
+
+1 == 1.0
+
+"1" == 1
+
+dat = diem >= 4.0
+
+dat

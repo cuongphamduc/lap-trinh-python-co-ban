@@ -1,0 +1,4 @@
+Học lập trình là học cách suy nghĩ.
+Python giúp việc đó nhẹ nhàng hơn.
+
+Hãy viết mã mỗi ngày!

@@ -1,0 +1,10 @@
+>>> s = "PYTHON"
+>>> s[1:4], s[-2:], s[::2], s[::-1], s[4:1:-1]
+('YTH', 'ON', 'PTO', 'NOHTYP', 'OHT')
+>>> dau, *giua, cuoi = "PTIT"
+>>> tu = "học đi đôi với hành".split()
+>>> print(len(tu), "-".join(t[0] for t in tu), {len(t) for t in tu})
+5 h-đ-đ-v-h {2, 3, 4}
+>>> g = (x * x for x in range(4))
+>>> print(sum(g), sum(g))
+14 0

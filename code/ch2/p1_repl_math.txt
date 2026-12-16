@@ -1,0 +1,19 @@
+abs(-7.5)
+
+max(7.5, 9.0, 6.5)
+
+min(7.5, 9.0, 6.5)
+
+pow(2, 10)
+
+import math
+
+math.pi
+
+math.sqrt(16)
+
+math.floor(8.7)
+
+math.ceil(8.2)
+
+math.sqrt(-1)

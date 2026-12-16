@@ -1,0 +1,17 @@
+diem = 7.5
+
+diem
+
+diem = 8.0
+
+diem
+
+a = 5
+
+b = a
+
+a = 10
+
+a
+
+b

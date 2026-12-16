@@ -1,0 +1,9 @@
+diem = 6.5
+
+ket_qua = "Đạt" if diem >= 4.0 else "Không đạt"
+
+ket_qua
+
+so_mon_no = 0
+
+print(f"Bạn {'không ' if so_mon_no == 0 else ''}nợ môn.")

@@ -1,0 +1,33 @@
+hoc_phi = 12500000
+
+f"{hoc_phi:,} đồng"
+
+f"{hoc_phi:_} đồng"
+
+diem_tb = 8.456
+
+f"{diem_tb:.2f}"
+
+f"{diem_tb:.0f}"
+
+ti_le_dat = 0.8567
+
+f"{ti_le_dat:.1%}"
+
+f"|{'An':<10}|"
+
+f"|{'An':>10}|"
+
+f"|{'An':^10}|"
+
+f"|{42:6d}|"
+
+f"|{42:06d}|"
+
+f"|{diem_tb:8.2f}|"
+
+f"{hoc_phi:>15,}"
+
+f"{diem_tb = }"
+
+f"{hoc_phi:,}".replace(",", ".")

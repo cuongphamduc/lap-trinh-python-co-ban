@@ -1,0 +1,9 @@
+print("Họ tên:\tLê Văn Cường\nLớp:\tD24CQCN01-B")
+
+print("Thầy giáo dặn: \"Hãy tự gõ lại từng ví dụ!\"")
+
+print("Thư mục bài tập: C:\\Users\\cuong\\bai_tap")
+
+print(r"Thư mục bài tập: C:\Users\cuong\bai_tap")
+
+len("a\nb")

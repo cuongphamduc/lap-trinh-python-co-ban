@@ -1,0 +1,15 @@
+diem = 7.5
+
+0 <= diem <= 10
+
+0 <= diem and diem <= 10
+
+diem = 11
+
+0 <= diem <= 10
+
+1 < 2 < 3 < 4
+
+a = b = c = 5
+
+a == b == c

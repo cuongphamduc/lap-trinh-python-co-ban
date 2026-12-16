@@ -1,0 +1,13 @@
+ten_mon = "Lập trình Python cơ bản"
+
+"Python" in ten_mon
+
+"python" in ten_mon
+
+"python" in ten_mon.lower()
+
+"Java" not in ten_mon
+
+email = "an.nv@example.edu.vn"
+
+"@" in email and email.endswith(".edu.vn")

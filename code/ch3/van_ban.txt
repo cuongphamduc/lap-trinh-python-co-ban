@@ -1,0 +1,23 @@
+Dữ liệu có mặt ở khắp nơi trong cuộc sống của chúng ta. Mỗi ngày, một
+sinh viên tạo ra rất nhiều dữ liệu: điểm số, lịch học, tin nhắn, hình
+ảnh và cả những bước chân được điện thoại ghi lại. Dữ liệu chỉ có giá
+trị khi được tổ chức tốt, và lập trình là công cụ để tổ chức dữ liệu.
+
+Khi học lập trình, sinh viên thường nghĩ rằng viết lệnh là việc quan
+trọng nhất. Thật ra, chọn cấu trúc dữ liệu mới là việc quan trọng hơn.
+Một chương trình tốt là một chương trình có cấu trúc dữ liệu phù hợp
+với bài toán. Nếu cấu trúc dữ liệu phù hợp, các lệnh xử lý sẽ ngắn gọn
+và dễ hiểu. Nếu cấu trúc dữ liệu không phù hợp, chương trình sẽ dài,
+chậm và khó sửa.
+
+Python là ngôn ngữ lập trình được nhiều sinh viên lựa chọn vì Python
+có sẵn các cấu trúc dữ liệu mạnh. Danh sách dùng để lưu một dãy dữ
+liệu có thứ tự. Từ điển dùng để tra cứu dữ liệu theo khoá. Tập hợp
+dùng để loại bỏ dữ liệu trùng lặp. Với ba cấu trúc này, sinh viên đã
+có thể giải quyết rất nhiều bài toán xử lý dữ liệu trong học tập và
+trong công việc.
+
+Học lập trình cũng giống như học một ngôn ngữ mới: phải luyện tập mỗi
+ngày. Hãy bắt đầu từ những bài toán nhỏ, viết chương trình, chạy thử,
+sửa lỗi và viết lại. Mỗi chương trình chạy đúng là một bước tiến, và
+mỗi lỗi được sửa là một bài học.

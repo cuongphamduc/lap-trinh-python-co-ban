@@ -1,0 +1,5 @@
+SỔ TAY – hướng dẫn nhanh
+Ctrl+N: tạo ghi chú mới
+Ctrl+O: mở tệp văn bản
+Ctrl+S: lưu ghi chú
+F1: xem lại hướng dẫn này

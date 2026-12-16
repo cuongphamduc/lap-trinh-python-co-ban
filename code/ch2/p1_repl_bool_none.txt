@@ -1,0 +1,23 @@
+8.5 >= 4.0
+
+da_dong_hoc_phi = True
+
+type(da_dong_hoc_phi)
+
+True + True
+
+int(False)
+
+true
+
+diem_thi = None
+
+print(diem_thi)
+
+type(diem_thi)
+
+diem_thi is None
+
+ket_qua = print("Xin chào")
+
+print(ket_qua)

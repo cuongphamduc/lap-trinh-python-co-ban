@@ -1,0 +1,5 @@
+Dữ liệu có mặt ở khắp nơi trong cuộc sống của chúng ta. Mỗi ngày, một
+sinh viên tạo ra rất nhiều dữ liệu: điểm số, lịch học, tin nhắn, hình
+ảnh và cả những bước chân được điện thoại ghi lại. Dữ liệu chỉ có giá
+trị khi được tổ chức tốt, và lập trình là công cụ để tổ chức dữ liệu.
+...

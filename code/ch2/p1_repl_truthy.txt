@@ -1,0 +1,21 @@
+bool(0)
+
+bool(42)
+
+bool(-0.5)
+
+bool("")
+
+bool("Python")
+
+bool(" ")
+
+bool("0")
+
+bool("False")
+
+bool(None)
+
+bool([])
+
+bool([0])

@@ -1,0 +1,31 @@
+type(42)
+
+type(8.5)
+
+type("42")
+
+type(42 / 6)
+
+"5" + "3"
+
+int("5") + int("3")
+
+float("8.5")
+
+int(" 42 ")
+
+str(42) + " sinh viên"
+
+float(7)
+
+int(8.9)
+
+int(-8.9)
+
+round(8.9)
+
+int("8.5")
+
+int(float("8.5"))
+
+int("tám")
