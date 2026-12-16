@@ -32,6 +32,12 @@ uv run python code/ch5/<ten_tep>.py
 
 Nhiều ví dụ đọc, ghi tệp trong thư mục hiện tại; nên chạy từ đúng thư mục của chương (`cd code/chN`).
 
+## Tác giả
+
+ThS. Phạm Đức Cường – Học viện Công nghệ Bưu chính Viễn thông (PTIT).
+
+Góp ý về giáo trình và mã nguồn xin gửi về cuongpd@ptit.edu.vn hoặc mở một issue trên kho này.
+
 ## Lưu ý
 
 Gợi ý đáp án chỉ là một trong nhiều cách làm đúng. Hãy tự làm trước khi đối chiếu.
