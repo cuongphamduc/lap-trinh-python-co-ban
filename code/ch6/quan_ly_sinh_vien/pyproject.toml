@@ -1,0 +1,26 @@
+[project]
+name = "quan-ly-sinh-vien"
+version = "1.0.0"
+description = "Ứng dụng quản lý sinh viên có giao diện PyQt6"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "pyqt6>=6.12.1",
+]
+
+[dependency-groups]
+dev = [
+    "pyinstaller>=6.22.3",
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 76
+
+[tool.ruff.lint]
+extend-select = ["E", "W", "UP"]

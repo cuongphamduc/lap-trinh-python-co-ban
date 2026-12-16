@@ -1,0 +1,9 @@
+2lop = "D24"
+
+ho ten = "Lê Văn Cường"
+
+class = "D24CQCN01-B"
+
+Diem = 9.0
+
+diem

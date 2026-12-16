@@ -1,0 +1,22 @@
+{
+  "ten_lop": "D24CQCN01-B",
+  "sinh_vien": [
+    {
+      "ma_sv": "B24DCCN001",
+      "ho_ten": "Nguyễn Văn An",
+      "diem": [
+        8.0,
+        7.5,
+        9.0
+      ]
+    },
+    {
+      "ma_sv": "B24DCCN002",
+      "ho_ten": "Trần Thị Bình",
+      "diem": [
+        6.5,
+        7.0
+      ]
+    }
+  ]
+}

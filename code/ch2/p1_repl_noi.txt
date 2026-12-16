@@ -1,0 +1,17 @@
+ho_dem = "Nguyễn Văn"
+
+ten = "An"
+
+ho_ten = ho_dem + " " + ten
+
+ho_ten
+
+"=" * 30
+
+"Cố lên! " * 3
+
+so_tin_chi = 3
+
+"Số tín chỉ: " + so_tin_chi
+
+"Số tín chỉ: " + str(so_tin_chi)

@@ -1,0 +1,385 @@
+>>> diem_a = [8.5, 7.0]
+>>> diem_b = diem_a
+>>> diem_b.append(9.0)
+>>> diem_a
+[8.5, 7.0, 9.0]
+>>> diem_a is diem_b
+True
+
+>>> lop_a = "D24CQCN01"
+>>> lop_b = lop_a
+>>> lop_b = lop_b + "-B"
+>>> lop_a
+'D24CQCN01'
+>>> lop_b
+'D24CQCN01-B'
+>>> lop_a is lop_b
+False
+
+>>> diem_c = [8.5, 7.0, 9.0]
+>>> diem_a == diem_c
+True
+>>> diem_a is diem_c
+False
+>>> id(diem_a) == id(diem_b), id(diem_a) == id(diem_c)
+(True, False)
+
+>>> diem = [8.5, 7.0, 9.0, 6.5]
+>>> rong = []
+>>> list("PTIT")
+['P', 'T', 'I', 'T']
+>>> list(range(1, 6))
+[1, 2, 3, 4, 5]
+>>> [0] * 5
+[0, 0, 0, 0, 0]
+>>> ho_so = ["B24DCCN001", "Nguyễn Văn An", 2006, 8.5, True]
+>>> len(ho_so)
+5
+
+>>> ten = ["An", "Bình", "Cường", "Dung", "Huy", "Lan"]
+>>> ten[0]
+'An'
+>>> ten[2]
+'Cường'
+>>> ten[-1]
+'Lan'
+>>> ten[-2]
+'Huy'
+>>> ten[6]
+Traceback (most recent call last):
+  File "<python-input-5>", line 1, in <module>
+    ten[6]
+    ~~~^^^
+IndexError: list index out of range
+
+>>> ten[1:4]
+['Bình', 'Cường', 'Dung']
+>>> ten[:3]
+['An', 'Bình', 'Cường']
+>>> ten[3:]
+['Dung', 'Huy', 'Lan']
+>>> ten[-2:]
+['Huy', 'Lan']
+>>> ten[:]
+['An', 'Bình', 'Cường', 'Dung', 'Huy', 'Lan']
+
+>>> so = list(range(10))
+>>> so
+[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+>>> so[1:8:2]
+[1, 3, 5, 7]
+>>> so[::3]
+[0, 3, 6, 9]
+>>> so[::-1]
+[9, 8, 7, 6, 5, 4, 3, 2, 1, 0]
+>>> so[7:2:-2]
+[7, 5, 3]
+>>> so[5:100]
+[5, 6, 7, 8, 9]
+
+>>> so[0:3] = [100, 200]
+>>> so
+[100, 200, 3, 4, 5, 6, 7, 8, 9]
+
+>>> diem = [8.5, 7.0, 9.0]
+>>> diem[1] = 7.5
+>>> diem.append(6.0)
+>>> diem.insert(0, 10.0)
+>>> diem
+[10.0, 8.5, 7.5, 9.0, 6.0]
+>>> diem.extend([5.5, 8.0])
+>>> diem
+[10.0, 8.5, 7.5, 9.0, 6.0, 5.5, 8.0]
+
+>>> a = [1, 2]
+>>> a.append([3, 4])
+>>> a
+[1, 2, [3, 4]]
+>>> len(a)
+3
+>>> b = [1, 2]
+>>> b.extend([3, 4])
+>>> b
+[1, 2, 3, 4]
+
+>>> diem
+[10.0, 8.5, 7.5, 9.0, 6.0, 5.5, 8.0]
+>>> cuoi = diem.pop()
+>>> cuoi
+8.0
+>>> dau = diem.pop(0)
+>>> dau
+10.0
+>>> diem.remove(7.5)
+>>> diem
+[8.5, 9.0, 6.0, 5.5]
+>>> del diem[1]
+>>> diem
+[8.5, 6.0, 5.5]
+>>> diem.remove(4.0)
+Traceback (most recent call last):
+  File "<python-input-9>", line 1, in <module>
+    diem.remove(4.0)
+    ~~~~~~~~~~~^^^^^
+ValueError: list.remove(x): x not in list
+
+>>> diem = [8.5, 7.0]
+>>> diem = diem.append(9.0)
+>>> print(diem)
+None
+
+>>> xep_loai = ["Giỏi", "Khá", "Khá", "Trung bình", "Khá", "Giỏi"]
+>>> "Khá" in xep_loai
+True
+>>> "Yếu" not in xep_loai
+True
+>>> xep_loai.index("Khá")
+1
+>>> xep_loai.count("Khá")
+3
+>>> xep_loai.index("Yếu")
+Traceback (most recent call last):
+  File "<python-input-5>", line 1, in <module>
+    xep_loai.index("Yếu")
+    ~~~~~~~~~~~~~~^^^^^^^
+ValueError: list.index(x): x not in list
+
+>>> diem = [8.5, 7.0, 9.0, 6.5]
+>>> sorted(diem)
+[6.5, 7.0, 8.5, 9.0]
+>>> diem
+[8.5, 7.0, 9.0, 6.5]
+>>> diem.sort(reverse=True)
+>>> diem
+[9.0, 8.5, 7.0, 6.5]
+
+>>> mon = ["Toán rời rạc", "Tin học", "Giải tích", "Vật lý"]
+>>> sorted(mon, key=len)
+['Vật lý', 'Tin học', 'Giải tích', 'Toán rời rạc']
+>>> tu = ["python", "Java", "c", "Go"]
+>>> sorted(tu)
+['Go', 'Java', 'c', 'python']
+>>> sorted(tu, key=str.lower)
+['c', 'Go', 'Java', 'python']
+>>> sorted([-7, 2, -1, 5], key=abs)
+[-1, 2, 5, -7]
+
+>>> sorted([3, "hai", 1])
+Traceback (most recent call last):
+  File "<python-input-0>", line 1, in <module>
+    sorted([3, "hai", 1])
+    ~~~~~~^^^^^^^^^^^^^^^
+TypeError: '<' not supported between instances of 'str' and 'int'
+
+>>> bang_diem = [
+...     [8.0, 7.5, 9.0],
+...     [6.5, 8.0, 7.0],
+...     [9.5, 9.0, 10.0],
+... ]
+>>> bang_diem[1]
+[6.5, 8.0, 7.0]
+>>> bang_diem[1][2]
+7.0
+>>> len(bang_diem), len(bang_diem[0])
+(3, 3)
+
+>>> goc = [8.5, 7.0, 9.0]
+>>> ban_sao = goc.copy()
+>>> ban_sao[0] = 0.0
+>>> goc
+[8.5, 7.0, 9.0]
+>>> ban_sao
+[0.0, 7.0, 9.0]
+
+>>> goc = [[8.0, 7.5], [6.5, 8.0]]
+>>> nong = goc.copy()
+>>> nong is goc
+False
+>>> nong[0] is goc[0]
+True
+>>> nong[0][0] = 0.0
+>>> goc
+[[0.0, 7.5], [6.5, 8.0]]
+
+>>> import copy
+>>> goc = [[8.0, 7.5], [6.5, 8.0]]
+>>> sau = copy.deepcopy(goc)
+>>> sau[0] is goc[0]
+False
+>>> sau[0][0] = 0.0
+>>> goc
+[[8.0, 7.5], [6.5, 8.0]]
+>>> sau
+[[0.0, 7.5], [6.5, 8.0]]
+
+>>> luoi = [[0] * 3] * 3
+>>> luoi
+[[0, 0, 0], [0, 0, 0], [0, 0, 0]]
+>>> luoi[0][0] = 1
+>>> luoi
+[[1, 0, 0], [1, 0, 0], [1, 0, 0]]
+>>> luoi[0] is luoi[1] is luoi[2]
+True
+
+>>> luoi = [[0] * 3 for _ in range(3)]
+>>> luoi[0][0] = 1
+>>> luoi
+[[1, 0, 0], [0, 0, 0], [0, 0, 0]]
+
+>>> ma_mon = {"INT1154", "BAS1203", "INT1154", "ELE1433"}
+>>> len(ma_mon)
+3
+>>> so = {3, 1, 2, 3, 3, 1}
+>>> so
+{1, 2, 3}
+>>> {1, 2, 3} == {3, 2, 1}
+True
+>>> rong = set()
+>>> type({})
+<class 'dict'>
+
+>>> dang_ky = ["An", "Bình", "An", "Cường", "Bình", "An"]
+>>> sorted(set(dang_ky))
+['An', 'Bình', 'Cường']
+>>> len(dang_ky), len(set(dang_ky))
+(6, 3)
+
+>>> clb = {"An", "Bình"}
+>>> clb.add("Cường")
+>>> clb.add("An")
+>>> len(clb)
+3
+>>> clb.discard("Bình")
+>>> clb.discard("Dung")
+>>> clb.remove("Dung")
+Traceback (most recent call last):
+  File "<python-input-6>", line 1, in <module>
+    clb.remove("Dung")
+    ~~~~~~~~~~^^^^^^^^
+KeyError: 'Dung'
+>>> "An" in clb
+True
+
+>>> lap_trinh = {"An", "Bình", "Cường", "Dung"}
+>>> tieng_anh = {"Cường", "Dung", "Huy", "Lan"}
+>>> sorted(lap_trinh | tieng_anh)
+['An', 'Bình', 'Cường', 'Dung', 'Huy', 'Lan']
+>>> sorted(lap_trinh & tieng_anh)
+['Cường', 'Dung']
+>>> sorted(lap_trinh - tieng_anh)
+['An', 'Bình']
+>>> sorted(lap_trinh ^ tieng_anh)
+['An', 'Bình', 'Huy', 'Lan']
+
+>>> tien_quyet = {"Tin học cơ sở", "Toán rời rạc"}
+>>> da_hoc = {"Giải tích", "Tin học cơ sở", "Toán rời rạc", "Vật lý"}
+>>> tien_quyet <= da_hoc
+True
+>>> {"Toán rời rạc", "Xác suất thống kê"} - da_hoc
+{'Xác suất thống kê'}
+
+>>> nhom = {[1, 2], [3, 4]}
+Traceback (most recent call last):
+  File "<python-input-0>", line 1, in <module>
+    nhom = {[1, 2], [3, 4]}
+           ^^^^^^^^^^^^^^^^
+TypeError: cannot use 'list' as a set element (unhashable type: 'list')
+
+>>> diem = {"B24DCCN001": 8.5, "B24DCCN002": 7.0, "B24DCCN003": 9.0}
+>>> diem["B24DCCN002"]
+7.0
+>>> len(diem)
+3
+>>> "B24DCCN003" in diem
+True
+>>> 9.0 in diem
+False
+>>> diem["B24DCCN009"]
+Traceback (most recent call last):
+  File "<python-input-5>", line 1, in <module>
+    diem["B24DCCN009"]
+    ~~~~^^^^^^^^^^^^^^
+KeyError: 'B24DCCN009'
+
+>>> print(diem.get("B24DCCN009"))
+None
+>>> diem.get("B24DCCN009", 0.0)
+0.0
+>>> diem.get("B24DCCN001", 0.0)
+8.5
+
+>>> gia = {"bút bi": 5000, "vở": 12000}
+>>> gia["thước"] = 8000
+>>> gia["vở"] = 15000
+>>> gia
+{'bút bi': 5000, 'vở': 15000, 'thước': 8000}
+>>> gia.update({"tẩy": 4000, "bút bi": 6000})
+>>> gia
+{'bút bi': 6000, 'vở': 15000, 'thước': 8000, 'tẩy': 4000}
+>>> da_xoa = gia.pop("thước")
+>>> da_xoa
+8000
+>>> del gia["tẩy"]
+>>> gia
+{'bút bi': 6000, 'vở': 15000}
+>>> gia.pop("compa", None)
+
+>>> nhom = {}
+>>> nhom.setdefault("Giỏi", []).append("An")
+>>> nhom.setdefault("Khá", []).append("Bình")
+>>> nhom.setdefault("Giỏi", []).append("Cường")
+>>> nhom
+{'Giỏi': ['An', 'Cường'], 'Khá': ['Bình']}
+
+>>> mac_dinh = {"co_chu": 12, "mau": "đen", "dam": False}
+>>> nguoi_dung = {"co_chu": 14, "dam": True}
+>>> mac_dinh | nguoi_dung
+{'co_chu': 14, 'mau': 'đen', 'dam': True}
+
+>>> lich = {["thứ 2", "tiết 1"]: "Python"}
+Traceback (most recent call last):
+  File "<python-input-0>", line 1, in <module>
+    lich = {["thứ 2", "tiết 1"]: "Python"}
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: cannot use 'list' as a dict key (unhashable type: 'list')
+
+>>> hash("B24DCCN002") == hash("B24DCCN002")
+True
+>>> hash(2026), hash(8.5)
+(2026, 1152921504606846984)
+>>> hash([1, 2])
+Traceback (most recent call last):
+  File "<python-input-2>", line 1, in <module>
+    hash([1, 2])
+    ~~~~^^^^^^^^
+TypeError: unhashable type: 'list'
+
+>>> from collections import deque
+>>> hang = deque(["An", "Bình", "Cường"])
+>>> hang.append("Dung")
+>>> hang.appendleft("Huy")
+>>> hang
+deque(['Huy', 'An', 'Bình', 'Cường', 'Dung'])
+>>> hang.popleft()
+'Huy'
+>>> hang.pop()
+'Dung'
+>>> hang
+deque(['An', 'Bình', 'Cường'])
+>>> hang[0], hang[-1], len(hang)
+('An', 'Cường', 3)
+
+>>> lich_su = deque(maxlen=3)
+>>> for lenh in ["ls", "cd code", "python bai1.py", "uv add numpy"]:
+...     lich_su.append(lenh)
+...
+>>> lich_su
+deque(['cd code', 'python bai1.py', 'uv add numpy'], maxlen=3)
+
+>>> truc_nhat = deque(["An", "Bình", "Cường", "Dung"])
+>>> truc_nhat.rotate(-1)
+>>> truc_nhat
+deque(['Bình', 'Cường', 'Dung', 'An'])
+>>> truc_nhat.rotate(1)
+>>> truc_nhat
+deque(['An', 'Bình', 'Cường', 'Dung'])

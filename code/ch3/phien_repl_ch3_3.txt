@@ -1,0 +1,95 @@
+>>> diem = [8.5, 4.0, 7.0, 9.0, 3.5]
+>>> he_100 = []
+>>> for d in diem:
+...     he_100.append(d * 10)
+...
+>>> he_100
+[85.0, 40.0, 70.0, 90.0, 35.0]
+>>> [d * 10 for d in diem]
+[85.0, 40.0, 70.0, 90.0, 35.0]
+
+>>> [d for d in diem if d >= 5]
+[8.5, 7.0, 9.0]
+>>> [d * 10 for d in diem if d >= 5]
+[85.0, 70.0, 90.0]
+>>> ["đạt" if d >= 5 else "trượt" for d in diem]
+['đạt', 'trượt', 'đạt', 'đạt', 'trượt']
+>>> [ten.upper() for ten in ["an", "bình"]]
+['AN', 'BÌNH']
+
+>>> ten = ["An", "Bình", "Cường", "Dung", "Huy"]
+>>> {len(t) for t in ten}
+{2, 3, 4, 5}
+>>> {t: len(t) for t in ten}
+{'An': 2, 'Bình': 4, 'Cường': 5, 'Dung': 4, 'Huy': 3}
+>>> bang_diem = {"An": 8.5, "Bình": 4.0, "Cường": 7.0}
+>>> {t: d for t, d in bang_diem.items() if d >= 5}
+{'An': 8.5, 'Cường': 7.0}
+>>> {d: t for t, d in bang_diem.items()}
+{8.5: 'An', 4.0: 'Bình', 7.0: 'Cường'}
+
+>>> ma_tran = [[1, 2, 3], [4, 5, 6]]
+>>> [x for hang in ma_tran for x in hang]
+[1, 2, 3, 4, 5, 6]
+>>> [[x * 2 for x in hang] for hang in ma_tran]
+[[2, 4, 6], [8, 10, 12]]
+>>> [(i, j) for i in range(2) for j in range(3) if i != j]
+[(0, 1), (0, 2), (1, 0), (1, 2)]
+
+>>> ten = ["An", "Bình", "Cường"]
+>>> diem = [8.5, 7.0, 9.0]
+>>> list(zip(ten, diem))
+[('An', 8.5), ('Bình', 7.0), ('Cường', 9.0)]
+>>> for t, d in zip(ten, diem):
+...     print(f"{t}: {d}")
+...
+An: 8.5
+Bình: 7.0
+Cường: 9.0
+>>> dict(zip(ten, diem))
+{'An': 8.5, 'Bình': 7.0, 'Cường': 9.0}
+>>> list(zip(ten, diem, ["Giỏi", "Khá", "Giỏi"]))
+[('An', 8.5, 'Giỏi'), ('Bình', 7.0, 'Khá'), ('Cường', 9.0, 'Giỏi')]
+
+>>> list(zip(ten, [8.5, 7.0]))
+[('An', 8.5), ('Bình', 7.0)]
+>>> list(zip(ten, [8.5, 7.0], strict=True))
+Traceback (most recent call last):
+  File "<python-input-1>", line 1, in <module>
+    list(zip(ten, [8.5, 7.0], strict=True))
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: zip() argument 2 is shorter than argument 1
+
+>>> diem = [8.5, 4.0, 7.0]
+>>> any(d < 5 for d in diem)
+True
+>>> all(d >= 5 for d in diem)
+False
+>>> all(0 <= d <= 10 for d in diem)
+True
+>>> mat_khau = "ptit2026"
+>>> any(c.isdigit() for c in mat_khau), any(c.isupper() for c in mat_khau)
+(True, False)
+>>> all([]), any([])
+(True, False)
+
+>>> diem = [8.5, 7.0, 9.0]
+>>> it = iter(diem)
+>>> next(it)
+8.5
+>>> next(it)
+7.0
+>>> next(it)
+9.0
+>>> next(it)
+Traceback (most recent call last):
+  File "<python-input-5>", line 1, in <module>
+    next(it)
+    ~~~~^^^^
+StopIteration
+
+>>> cap = zip(["An", "Bình"], [8.5, 7.0])
+>>> list(cap)
+[('An', 8.5), ('Bình', 7.0)]
+>>> list(cap)
+[]

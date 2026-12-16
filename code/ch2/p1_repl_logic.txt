@@ -1,0 +1,17 @@
+diem = 7.5
+
+so_buoi_nghi = 4
+
+diem >= 4.0 and so_buoi_nghi <= 3
+
+diem >= 4.0 or so_buoi_nghi <= 3
+
+not diem >= 4.0
+
+diem_ren_luyen = 85
+
+diem >= 8.0 and diem_ren_luyen >= 80 or diem >= 9.0
+
+so_bai = 0
+
+so_bai != 0 and 10 / so_bai > 2

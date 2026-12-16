@@ -1,0 +1,227 @@
+>>> sv = ("B24DCCN001", "Nguyễn Văn An", 8.5)
+>>> toa_do = 3, 4
+>>> type(toa_do)
+<class 'tuple'>
+>>> rong = ()
+>>> tuple([1, 2, 3])
+(1, 2, 3)
+>>> sv[1]
+'Nguyễn Văn An'
+>>> sv[-1]
+8.5
+>>> sv[:2]
+('B24DCCN001', 'Nguyễn Văn An')
+>>> len(sv), 8.5 in sv
+(3, True)
+
+>>> khong_phai_bo = (5)
+>>> type(khong_phai_bo)
+<class 'int'>
+>>> bo_mot_phan_tu = (5,)
+>>> type(bo_mot_phan_tu)
+<class 'tuple'>
+
+>>> sv[2] = 9.0
+Traceback (most recent call last):
+  File "<python-input-0>", line 1, in <module>
+    sv[2] = 9.0
+    ~~^^^
+TypeError: 'tuple' object does not support item assignment
+>>> sv.append("D24CQCN01-B")
+Traceback (most recent call last):
+  File "<python-input-1>", line 1, in <module>
+    sv.append("D24CQCN01-B")
+    ^^^^^^^^^
+AttributeError: 'tuple' object has no attribute 'append'
+
+>>> sv = "B24DCCN001", "Nguyễn Văn An", 8.5
+>>> ma_sv, ho_ten, diem = sv
+>>> ho_ten
+'Nguyễn Văn An'
+>>> diem
+8.5
+
+>>> ma_sv, ho_ten = sv
+Traceback (most recent call last):
+  File "<python-input-0>", line 1, in <module>
+    ma_sv, ho_ten = sv
+    ^^^^^^^^^^^^^
+ValueError: too many values to unpack (expected 2, got 3)
+
+>>> diem_so = (9.5, 9.0, 8.0, 7.5, 6.0, 4.5)
+>>> cao_nhat, *con_lai = diem_so
+>>> cao_nhat
+9.5
+>>> con_lai
+[9.0, 8.0, 7.5, 6.0, 4.5]
+>>> dau, *giua, cuoi = diem_so
+>>> giua
+[9.0, 8.0, 7.5, 6.0]
+
+>>> a, b = 3, 7
+>>> a, b = b, a
+>>> a, b
+(7, 3)
+
+>>> lich_hoc = {
+...     ("Thứ 2", 1): "Python",
+...     ("Thứ 2", 3): "Giải tích",
+...     ("Thứ 4", 1): "Vật lý",
+... }
+>>> lich_hoc[("Thứ 2", 3)]
+'Giải tích'
+>>> lich_hoc.get(("Thứ 3", 1), "Nghỉ")
+'Nghỉ'
+>>> [mon for (thu, ca), mon in lich_hoc.items() if thu == "Thứ 2"]
+['Python', 'Giải tích']
+
+>>> sv = ("Nguyễn Văn An", [8.5, 7.0])
+>>> sv[1].append(9.0)
+>>> sv
+('Nguyễn Văn An', [8.5, 7.0, 9.0])
+>>> sv[1] = [10.0]
+Traceback (most recent call last):
+  File "<python-input-3>", line 1, in <module>
+    sv[1] = [10.0]
+    ~~^^^
+TypeError: 'tuple' object does not support item assignment
+>>> hash(sv)
+Traceback (most recent call last):
+  File "<python-input-4>", line 1, in <module>
+    hash(sv)
+    ~~~~^^^^
+TypeError: unhashable type: 'list'
+
+>>> from collections import namedtuple
+>>> SinhVien = namedtuple("SinhVien", ["ma_sv", "ho_ten", "diem"])
+>>> sv = SinhVien("B24DCCN001", "Nguyễn Văn An", 8.5)
+>>> sv.ho_ten
+'Nguyễn Văn An'
+>>> sv[2]
+8.5
+>>> sv
+SinhVien(ma_sv='B24DCCN001', ho_ten='Nguyễn Văn An', diem=8.5)
+
+>>> ma_sv = "B24DCCN001"
+>>> ma_sv[0], ma_sv[-1], len(ma_sv)
+('B', '1', 10)
+>>> ma_sv[1:3]
+'24'
+>>> ma_sv[3:7]
+'DCCN'
+>>> ma_sv[::-1]
+'100NCCD42B'
+>>> "CN" in ma_sv
+True
+
+>>> ma_sv[0] = "N"
+Traceback (most recent call last):
+  File "<python-input-0>", line 1, in <module>
+    ma_sv[0] = "N"
+    ~~~~~^^^
+TypeError: 'str' object does not support item assignment
+
+>>> ten = "nguyễn văn an"
+>>> ten.upper()
+'NGUYỄN VĂN AN'
+>>> ten
+'nguyễn văn an'
+>>> ten = ten.upper()
+>>> ten
+'NGUYỄN VĂN AN'
+
+>>> email = "an.nv@stu.ptit.edu.vn"
+>>> email.find("@")
+5
+>>> email.find("#")
+-1
+>>> email.endswith(".edu.vn")
+True
+>>> email.count(".")
+4
+>>> "0912345678".isdigit(), "09123abc".isdigit()
+(True, False)
+>>> "Cường".isalpha(), "Văn An".isalpha()
+(True, False)
+
+>>> "  Trần Thị Bình \n".strip()
+'Trần Thị Bình'
+>>> "2026-11-24".replace("-", "/")
+'2026/11/24'
+>>> "7".zfill(3)
+'007'
+>>> "python cơ bản".title()
+'Python Cơ Bản'
+>>> "Xin chào".center(20, "*")
+'******Xin chào******'
+
+>>> dong = "B24DCCN001,Nguyễn Văn An,8.5"
+>>> phan = dong.split(",")
+>>> phan
+['B24DCCN001', 'Nguyễn Văn An', '8.5']
+>>> " - ".join(phan)
+'B24DCCN001 - Nguyễn Văn An - 8.5'
+>>> "  học   Python   thật vui ".split()
+['học', 'Python', 'thật', 'vui']
+>>> "".join(["P", "T", "I", "T"])
+'PTIT'
+>>> ", ".join([8.5, 7.0])
+Traceback (most recent call last):
+  File "<python-input-6>", line 1, in <module>
+    ", ".join([8.5, 7.0])
+    ~~~~~~~~~^^^^^^^^^^^^
+TypeError: sequence item 0: expected str instance, float found
+
+>>> import unicodedata
+>>> dung_san = "Cường"
+>>> to_hop = unicodedata.normalize("NFD", dung_san)
+>>> len(dung_san), len(to_hop)
+(5, 8)
+>>> dung_san == to_hop
+False
+>>> unicodedata.normalize("NFC", to_hop) == dung_san
+True
+
+>>> import re
+>>> re.fullmatch(r"B\d{2}[A-Z]{4}\d{3}", "B24DCCN001")
+<re.Match object; span=(0, 10), match='B24DCCN001'>
+>>> print(re.fullmatch(r"B\d{2}[A-Z]{4}\d{3}", "B24DCCN01"))
+None
+>>> kq = re.search(r"\d+", "Phòng 305 nhà A2")
+>>> kq.group(), kq.start()
+('305', 6)
+>>> re.findall(r"\d+", "Phòng 305 nhà A2, tiết 7 đến tiết 9")
+['305', '2', '7', '9']
+>>> re.sub(r"\s+", " ", "học   Python \t thật    vui")
+'học Python thật vui'
+
+>>> nhat_ky = "An: 8.5 điểm; Bình: 7 điểm; Cường: 9.25 điểm"
+>>> cac_cap = re.findall(r"(\w+): ([\d.]+)", nhat_ky)
+>>> cac_cap
+[('An', '8.5'), ('Bình', '7'), ('Cường', '9.25')]
+>>> {ten: float(diem) for ten, diem in cac_cap}
+{'An': 8.5, 'Bình': 7.0, 'Cường': 9.25}
+
+>>> nguyen_am = frozenset("aeiou")
+>>> "e" in nguyen_am
+True
+>>> sorted(nguyen_am | {"y"})
+['a', 'e', 'i', 'o', 'u', 'y']
+>>> nguyen_am.add("y")
+Traceback (most recent call last):
+  File "<python-input-3>", line 1, in <module>
+    nguyen_am.add("y")
+    ^^^^^^^^^^^^^
+AttributeError: 'frozenset' object has no attribute 'add'
+
+>>> khoang_cach = {
+...     frozenset({"Hà Nội", "Huế"}): 670,
+...     frozenset({"Huế", "Đà Nẵng"}): 95,
+... }
+>>> khoang_cach[frozenset({"Huế", "Hà Nội"})]
+670
+>>> nhom_a = frozenset({"An", "Bình"})
+>>> nhom_b = frozenset({"Bình", "An"})
+>>> cac_nhom = {nhom_a, nhom_b, frozenset({"Cường", "Dung"})}
+>>> len(cac_nhom)
+2

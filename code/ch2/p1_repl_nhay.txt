@@ -1,0 +1,13 @@
+"Lập trình Python"
+
+'Lập trình Python'
+
+cau_1 = "Bộ môn 'Khoa học máy tính' thông báo lịch thi"
+
+cau_2 = 'Thầy giáo dặn: "Hãy tự gõ lại từng ví dụ!"'
+
+print(cau_1)
+
+print(cau_2)
+
+ten_mon = "Lập trình Python'

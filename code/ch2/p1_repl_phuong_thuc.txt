@@ -1,0 +1,13 @@
+ho_ten = "nguyễn văn an"
+
+ho_ten.title()
+
+ho_ten.upper()
+
+"HỌC VIỆN".lower()
+
+ho_ten
+
+ho_ten = ho_ten.title()
+
+ho_ten

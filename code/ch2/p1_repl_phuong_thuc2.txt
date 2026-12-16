@@ -1,0 +1,35 @@
+ma_sv = "   b24dccn001  "
+
+ma_sv.strip()
+
+ma_sv.lstrip()
+
+ma_sv.rstrip()
+
+ma_sv.strip().upper()
+
+lop = "D24CQCN01-B"
+
+lop.replace("D24", "D25")
+
+lop.startswith("D24")
+
+lop.endswith("-N")
+
+lop.find("CN")
+
+lop.count("0")
+
+"2026".isdigit()
+
+"8.5".isdigit()
+
+dong = "B24DCCN001,Nguyễn Văn An,8.5"
+
+dong.split(",")
+
+"Nguyễn Văn An".split()
+
+"-".join(["24", "11", "2026"])
+
+"bai_tap_1.py".removesuffix(".py")

@@ -1,0 +1,26 @@
+[
+  {
+    "ma_sv": "B25DCCN001",
+    "ho_ten": "Nguyễn Văn An",
+    "diem_hp": 8.1,
+    "dat": true
+  },
+  {
+    "ma_sv": "B25DCCN002",
+    "ho_ten": "Trần Thị Bình",
+    "diem_hp": 7.0,
+    "dat": true
+  },
+  {
+    "ma_sv": "B25DCCN003",
+    "ho_ten": "Lê Minh Cường",
+    "diem_hp": 9.2,
+    "dat": true
+  },
+  {
+    "ma_sv": "B25DCCN005",
+    "ho_ten": "Hoàng Đức Giang",
+    "diem_hp": 3.6,
+    "dat": false
+  }
+]
