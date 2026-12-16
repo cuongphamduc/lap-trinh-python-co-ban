@@ -17,7 +17,7 @@ Tệp `*.txt` có tên bắt đầu bằng `repl` hoặc chứa `_repl_` là b�
 Cần Python 3.14 trở lên.
 
 ```bash
-git clone <địa chỉ kho này>
+git clone https://github.com/cuongphamduc/lap-trinh-python-co-ban.git
 cd lap-trinh-python-co-ban
 python code/ch1/xin_chao.py
 ```
