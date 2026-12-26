@@ -8,7 +8,7 @@ print(cn03.nlargest(5, "cuoi_ky")[["ho_ten", "cuoi_ky"]])
 
 # (b) tỉ lệ đạt của từng lớp (bỏ sinh viên vắng thi)
 co_diem = df.dropna(subset=["cuoi_ky"]).copy()
-co_diem["dat"] = co_diem["cuoi_ky"] >= 5
+co_diem["dat"] = co_diem["cuoi_ky"] >= 4
 print(co_diem.groupby("lop")["dat"].mean().round(2))
 
 # (c) 3 sinh viên tiến bộ nhiều nhất

@@ -3,7 +3,7 @@ import matplotlib.pyplot as plt
 import pandas as pd
 
 df = pd.read_csv("ket_qua_tong_ket.csv")    # tệp đã ghi ở mục 5.2.2
-thu_tu = ["Giỏi", "Khá", "Trung bình", "Yếu"]
+thu_tu = ["Xuất sắc", "Giỏi", "Khá", "Trung bình", "Yếu", "Kém"]
 dem = df["xep_loai"].value_counts().reindex(thu_tu)
 
 fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(8, 3.4),
@@ -13,7 +13,7 @@ ax1.pie(dem, labels=dem.index, autopct="%1.0f%%", startangle=90,
 ax1.set_title("Tỉ lệ xếp loại")
 
 ax2.barh(dem.index, dem.values)
-ax2.invert_yaxis()                      # để "Giỏi" nằm trên cùng
+ax2.invert_yaxis()                      # để "Xuất sắc" nằm trên cùng
 ax2.bar_label(ax2.containers[0], padding=3)
 ax2.set_xlabel("Số sinh viên")
 ax2.set_title("Số lượng theo xếp loại")

@@ -53,7 +53,7 @@ class SinhVien:
         nguong = [
             (9, "Xuất sắc"),
             (8, "Giỏi"),
-            (6.5, "Khá"),
+            (7, "Khá"),
             (5, "Trung bình"),
             (4, "Yếu"),
         ]

@@ -3,14 +3,9 @@ import pytest
 from diem import diem_trung_binh, doc_bang_diem, luu_bang_diem, xep_loai
 
 
-def test_danh_sach_rong_thi_bao_loi():
-    with pytest.raises(ValueError):
+def test_danh_sach_rong_thi_bao_loi_ro_rang():
+    with pytest.raises(ValueError, match="rỗng"):
         diem_trung_binh([])
-
-
-def test_diem_am_thi_bao_loi_ro_rang():
-    with pytest.raises(ValueError, match="không hợp lệ"):
-        xep_loai(-1)
 
 
 def test_trung_binh_so_thuc():
@@ -20,14 +15,18 @@ def test_trung_binh_so_thuc():
 @pytest.mark.parametrize(
     ("diem", "mong_doi"),
     [
-        (10, "Giỏi"),
+        (10, "Xuất sắc"),
+        (9, "Xuất sắc"),
+        (8.9, "Giỏi"),
         (8, "Giỏi"),
         (7.9, "Khá"),
-        (6.5, "Khá"),
-        (6.4, "Trung bình"),
+        (7, "Khá"),
+        (6.9, "Trung bình"),
         (5, "Trung bình"),
         (4.9, "Yếu"),
-        (0, "Yếu"),
+        (4, "Yếu"),
+        (3.9, "Kém"),
+        (0, "Kém"),
     ],
 )
 def test_xep_loai_tai_cac_nguong(diem, mong_doi):

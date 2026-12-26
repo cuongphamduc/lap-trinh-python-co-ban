@@ -62,13 +62,17 @@ df["tong_ket"] = (0.4 * df["giua_ky"] + 0.6 * df["cuoi_ky"]).round(1)
 def xep_loai(diem: float) -> str:
     if pd.isna(diem):
         return "Chưa có"
-    if diem >= 8.5:
+    if diem >= 9.0:
+        return "Xuất sắc"
+    if diem >= 8.0:
         return "Giỏi"
     if diem >= 7.0:
         return "Khá"
     if diem >= 5.0:
         return "Trung bình"
-    return "Yếu"
+    if diem >= 4.0:
+        return "Yếu"
+    return "Kém"
 
 df["xep_loai"] = df["tong_ket"].apply(xep_loai)
 df[["ho_ten", "giua_ky", "cuoi_ky", "tong_ket", "xep_loai"]].head()

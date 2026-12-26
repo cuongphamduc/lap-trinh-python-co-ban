@@ -12,7 +12,7 @@
 
 **Câu 6.** Khoá của từ điển phải băm được, mà mã băm phải không đổi trong suốt thời gian tồn tại của đối tượng. Danh sách là kiểu khả biến nên Python không cho băm; bộ là kiểu bất biến nên băm được. Tuy nhiên bộ `(1, [2, 3])` có chứa một danh sách nên cũng không băm được và không làm khoá được.
 
-**Câu 7.** Kết quả gồm ba dòng: `P ['T', 'I'] T`; rồi `5 h-đ-đ-v-h`; rồi `{2, 3, 4}`. Chuỗi `"PTIT"` được mở gói từng ký tự, phần giữa gom thành danh sách. Câu được tách thành 5 từ có độ dài 3, 2, 3, 3, 4; tập hợp chỉ giữ các độ dài khác nhau.
+**Câu 7.** Kết quả gồm ba dòng: `P ['T', 'I'] T`; rồi `5 h-đ-đ-v-h`; rồi `{2, 3, 4}`. Chuỗi `"PTIT"` được tách bộ từng ký tự, phần giữa gom thành danh sách. Câu được tách thành 5 từ có độ dài 3, 2, 3, 3, 4; tập hợp chỉ giữ các độ dài khác nhau.
 
 **Câu 9.** Generator không lưu sẵn các phần tử mà tạo ra từng phần tử khi được yêu cầu nên tốn rất ít bộ nhớ; đổi lại nó không có `len`, không có chỉ số và chỉ duyệt được một lần. Đoạn mã in ra `14 0`: lần `sum` đầu tiên duyệt hết generator (0 + 1 + 4 + 9), lần thứ hai không còn phần tử nào.
 

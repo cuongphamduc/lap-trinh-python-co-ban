@@ -10,12 +10,12 @@ def ghi_nhat_ky(ham):
     return boc
 
 
-def xep_loai(diem_tb: float) -> str:
-    return "Đạt" if diem_tb >= 5.0 else "Chưa đạt"
+def ket_qua_hp(diem: float) -> str:
+    return "Đạt" if diem >= 4.0 else "Không đạt"
 
 
-xep_loai = ghi_nhat_ky(xep_loai)       # bọc thủ công
-print(xep_loai(8.7))
+ket_qua_hp = ghi_nhat_ky(ket_qua_hp)   # bọc thủ công
+print(ket_qua_hp(8.7))
 
 
 @ghi_nhat_ky

@@ -19,10 +19,14 @@ class SinhVien:
     def xep_loai(self) -> str:
         """Xếp loại học lực theo điểm trung bình."""
         tb = self.diem_tb()
-        if tb >= 8.5:
+        if tb >= 9.0:
+            return "Xuất sắc"
+        if tb >= 8.0:
             return "Giỏi"
         if tb >= 7.0:
             return "Khá"
-        if tb >= 5.5:
+        if tb >= 5.0:
             return "Trung bình"
-        return "Yếu"
+        if tb >= 4.0:
+            return "Yếu"
+        return "Kém"

@@ -11,12 +11,14 @@ def tinh_diem_hp(
 
 
 def xep_loai(diem: float) -> str:
-    """Xếp loại điểm học phần theo thang 10."""
-    if diem >= 8.5:
+    """Xếp loại học lực theo thang điểm 10."""
+    if diem >= 9.0:
+        return "Xuất sắc"
+    if diem >= 8.0:
         return "Giỏi"
     if diem >= 7.0:
         return "Khá"
-    if diem >= 5.5:
+    if diem >= 5.0:
         return "Trung bình"
     if diem >= DIEM_DAT:
         return "Yếu"

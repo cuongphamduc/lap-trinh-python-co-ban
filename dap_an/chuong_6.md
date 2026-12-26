@@ -16,7 +16,7 @@ Câu 7. Linter tìm chỗ đáng ngờ trong mã (tên chưa định nghĩa, imp
 
 Câu 8. Trượt, vì `(0.1 + 0.2) / 2` bằng `0.15000000000000002` do sai số làm tròn của số thực. Sửa khẳng định thành `assert trung_binh(0.1, 0.2) == pytest.approx(0.15)` (và thêm `import pytest`).
 
-Câu 10. Bước phân tích của PyInstaller chỉ lần theo lệnh `import` nên không đưa tệp `giao_dien.ui` vào gói; ngoài ra khi chạy từ bản đóng gói, tệp nằm trong thư mục tạm `sys._MEIPASS` chứ không ở thư mục hiện hành. Cần (1) đóng gói với `--add-data "giao_dien.ui:."` và (2) mở tệp qua hàm `duong_dan_tai_nguyen("giao_dien.ui")`.
+Câu 10. Bước phân tích của PyInstaller chỉ lần theo lệnh `import` nên không đưa tệp `giao_dien.ui` vào bản đóng gói; ngoài ra khi chạy từ bản đóng gói, tệp nằm trong thư mục tạm `sys._MEIPASS` chứ không ở thư mục hiện hành. Cần (1) chạy PyInstaller với `--add-data "giao_dien.ui:."` và (2) mở tệp qua hàm `duong_dan_tai_nguyen("giao_dien.ui")`.
 
 **Bài tập**
 

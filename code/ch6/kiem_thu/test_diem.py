@@ -10,9 +10,9 @@ def test_trung_binh_mot_diem():
 
 
 def test_xep_loai_gioi():
-    assert xep_loai(9) == "Giỏi"
+    assert xep_loai(8.5) == "Giỏi"
     assert xep_loai(8) == "Giỏi"
 
 
-def test_xep_loai_yeu():
-    assert xep_loai(3) == "Yếu"
+def test_xep_loai_kem():
+    assert xep_loai(3) == "Kém"

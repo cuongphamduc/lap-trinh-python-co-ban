@@ -2,7 +2,7 @@
 
 **Câu hỏi ôn tập**
 
-**Câu 1.** Chương trình in `Đạt`. Các điều kiện được xét từ trên xuống và chỉ nhánh đầu tiên đúng được thực hiện: 8.5 >= 4.0 đã đúng nên nhánh `elif diem >= 8.5` không bao giờ được xét tới. Cách sửa: đặt điều kiện chặt hơn lên trước (`if diem >= 8.5` rồi mới `elif diem >= 4.0`).
+**Câu 1.** Chương trình in `Đạt`. Các điều kiện được xét từ trên xuống và chỉ nhánh đầu tiên đúng được thực hiện: 8.5 >= 4.0 đã đúng nên nhánh `elif diem >= 8.0` không bao giờ được xét tới. Cách sửa: đặt điều kiện chặt hơn lên trước (`if diem >= 8.0` rồi mới `elif diem >= 4.0`).
 
 **Câu 2.** Chương trình in `9 16`. Các lượt có `i` chẵn bị `continue` bỏ qua; các lượt `i` = 1, 3, 5, 7 cộng dồn được 16; đến `i` = 9 thì điều kiện `i > 7` đúng nên `break` kết thúc vòng lặp, lúc đó `i` vẫn giữ giá trị 9.
 

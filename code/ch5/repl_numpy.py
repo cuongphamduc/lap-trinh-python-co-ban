@@ -81,7 +81,7 @@ ten[mat_na]
 tong_ket[mat_na]
 mat_na.sum(), mat_na.mean()
 ten[(tong_ket >= 6) & (tong_ket < 8)]
-np.where(tong_ket >= 5, "Đạt", "Trượt")
+np.where(tong_ket >= 7, "Từ khá", "Dưới khá")
 d2 = diem.copy()
 d2[d2 < 5] = 5
 d2[2]

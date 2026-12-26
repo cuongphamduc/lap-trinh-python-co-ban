@@ -8,12 +8,18 @@ def tinh_diem_tb(ds_diem):
 
 
 def xep_loai(diem):
-    if diem >= 8:
+    if diem >= 9:
+        loai = "Xuất sắc"
+    elif diem >= 8:
         loai = "Giỏi"
-    elif diem >= 6.5:
+    elif diem >= 7:
         loai = "Khá"
-    else:
+    elif diem >= 5:
         loai = "Trung bình"
+    elif diem >= 4:
+        loai = "Yếu"
+    else:
+        loai = "Kém"
     return loai
 
 

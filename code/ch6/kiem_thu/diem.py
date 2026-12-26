@@ -13,15 +13,20 @@ def diem_trung_binh(ds_diem: list[float]) -> float:
 
 def xep_loai(diem: float) -> str:
     """Xếp loại học lực theo thang điểm 10."""
+    # Hai dòng kiểm tra dưới đây được bổ sung ở mục 6.2.3.3
     if not 0 <= diem <= 10:
         raise ValueError(f"Điểm không hợp lệ: {diem}")
+    if diem >= 9:
+        return "Xuất sắc"
     if diem >= 8:
         return "Giỏi"
-    if diem >= 6.5:
+    if diem >= 7:
         return "Khá"
     if diem >= 5:
         return "Trung bình"
-    return "Yếu"
+    if diem >= 4:
+        return "Yếu"
+    return "Kém"
 
 
 def luu_bang_diem(bang_diem: dict[str, float], duong_dan: Path) -> None:

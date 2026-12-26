@@ -17,8 +17,8 @@ def tao_bo_phan_tich() -> argparse.ArgumentParser:
     bo.add_argument("tep", type=Path, help="đường dẫn tệp điểm")
     bo.add_argument("-n", "--so-le", type=int, default=2,
                     help="số chữ số sau dấu phẩy (mặc định: 2)")
-    bo.add_argument("--nguong", type=float, default=5.0,
-                    help="điểm đạt tối thiểu (mặc định: 5.0)")
+    bo.add_argument("--nguong", type=float, default=4.0,
+                    help="điểm đạt tối thiểu (mặc định: 4.0)")
     bo.add_argument("-v", "--chi-tiet", action="store_true",
                     help="in thêm trung vị và độ lệch chuẩn")
     return bo

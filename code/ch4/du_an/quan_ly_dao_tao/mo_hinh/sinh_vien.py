@@ -32,11 +32,12 @@ class SinhVien(Nguoi):
         self._diem.append(diem)
 
     def xep_loai(self) -> str:
-        cac_muc = ((8.5, "Giỏi"), (7.0, "Khá"), (5.5, "Trung bình"))
+        cac_muc = ((9.0, "Xuất sắc"), (8.0, "Giỏi"), (7.0, "Khá"),
+                   (5.0, "Trung bình"), (4.0, "Yếu"))
         for nguong, loai in cac_muc:
             if self.diem_tb >= nguong:
                 return loai
-        return "Yếu"
+        return "Kém"
 
     def thanh_dict(self) -> dict:
         return {"ma_sv": self.ma_sv, "ho_ten": self.ho_ten,
